@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Midterm Project", "Midterm Project.csproj", "{856C05A6-AFC5-4D3D-9652-625DA20A897C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "obj", "obj", "{CA285D67-BB6D-2923-29FD-B5A1C6B8EB24}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Debug", "Debug", "{3DB07252-4F5B-61B7-192E-6C40720DF607}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "net9.0", "net9.0", "{423DF030-E479-861D-2231-1D1BC1956A42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{856C05A6-AFC5-4D3D-9652-625DA20A897C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{856C05A6-AFC5-4D3D-9652-625DA20A897C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{856C05A6-AFC5-4D3D-9652-625DA20A897C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{856C05A6-AFC5-4D3D-9652-625DA20A897C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3DB07252-4F5B-61B7-192E-6C40720DF607} = {CA285D67-BB6D-2923-29FD-B5A1C6B8EB24}
+		{423DF030-E479-861D-2231-1D1BC1956A42} = {3DB07252-4F5B-61B7-192E-6C40720DF607}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0448AC72-EEAD-48AF-8DA4-1FA7FE5BE61B}
+	EndGlobalSection
+EndGlobal
